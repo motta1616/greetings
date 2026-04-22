@@ -2,7 +2,7 @@ Saludis en Go
 
 Este paquete proporcina una forma simple de obtener saludos personales 
 
-## Instalacioón
+## Instalación
 Ejecuta el siguiente comando para instalar el paquete:
 
 ~~~bash
