@@ -5,9 +5,6 @@ Este paquete proporcina una forma simple de obtener saludos personales
 ## Instalacioón
 Ejecuta el siguiente comando para instalar el paquete:
 
-´´´bash
+~~~bash
 go get -u github.com/motta1616/greetings
-´´´
-
-## Uso
-Aqui tienes un ejemplo de como utilizar el paquete en tu 
+~~~
